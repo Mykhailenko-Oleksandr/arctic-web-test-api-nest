@@ -16,8 +16,8 @@ Backend‑сервіс на NestJS для керування Snippet‑ами. �
 1. Клонувати репозиторій і перейти в нього
 
 ```bash
-git clone https://github.com/Mykhailenko-Oleksandr/arctic-web-test-api
-cd arctic-web-test-api
+git clone https://github.com/Mykhailenko-Oleksandr/arctic-web-test-api-nest
+cd arctic-web-test-api-nest
 ```
 
 2.  Встановити залежності
